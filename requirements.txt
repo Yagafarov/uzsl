@@ -1,0 +1,9 @@
+numpy
+opencv-python
+mediapipe==0.10.14
+torch
+scikit-learn
+pillow
+edge-tts      # o'zbekcha neyron TTS (uz-UZ-MadinaNeural / SardorNeural)
+pygame        # audio ijro uchun
+pyttsx3       # zaxira TTS (offline)
